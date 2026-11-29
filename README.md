@@ -11,6 +11,8 @@ Wat je ermee krijgt:
 | **Kennisbank zoeken** | Doorzoekt de TOPdesk-kennisbank én de Embrace-intranetkennisbank in één opdracht |
 | **Optioneel: automatisch** | Verwerkt nieuwe tickets periodiek (cron) en plaatst het resultaat als *interne* notitie |
 
+![Topdesk Hermes Banner](TOPdesk_Hermes_Integration_Architecture.png)
+
 ```mermaid
 flowchart LR
     TD["TOPdesk Cloud<br/>/tas/api en /services/knowledge-base-v1"]
