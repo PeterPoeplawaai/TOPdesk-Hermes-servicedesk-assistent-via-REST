@@ -354,6 +354,3 @@ topdesk-hermes-servicedesk/
 - Hermes Agent, skills maken: <https://hermes-agent.nousresearch.com/docs/developer-guide/creating-skills>
 - Hermes Agent, skills gebruiken: <https://hermes-agent.nousresearch.com/docs/user-guide/features/skills>
 
-## Licentie
-
-Kies zelf een licentie voor je repository (bijvoorbeeld MIT) en voeg een `LICENSE`-bestand toe. Pas `author` in `SKILL.md` aan.
